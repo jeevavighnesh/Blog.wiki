@@ -9,3 +9,5 @@ It works currently with a remote cloud database with the configuration in Connec
 It will validate for valid user and will either throw exception or will add the user to database depending on its validation.
 
 I have assumed that the emailid is unique.
+
+Now a web page has been added to log in and register a user.
